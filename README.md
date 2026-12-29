@@ -102,6 +102,6 @@ npx playwright show-report
 
 <div align="center">
 
-**Badruddoza Dhrubo** · SQA Engineer candidate
+**Badruddoza Dhrubo** · SQA Engineer
 
 </div>
